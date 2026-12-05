@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "minAppVersion": 0,
   "note": "Sunward detection rules. Any value left out uses the app's built-in default. Bump version on every change, then sign.",
   "apps": {
@@ -111,13 +111,15 @@
           "Write a comment",
           "Add a comment"
         ],
-        "progress_class": "SeekBar",
-        "progress_depth": 5,
         "min_fill": 0.5,
         "creator_labels": [
           "'s reels",
           "Ver reels de"
-        ]
+        ],
+        "reels_tabs": [
+          "Reels"
+        ],
+        "between_reels_ms": 1500
       }
     }
   }
