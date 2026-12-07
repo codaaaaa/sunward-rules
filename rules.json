@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "minAppVersion": 0,
   "note": "Sunward detection rules. Any value left out uses the app's built-in default. Bump version on every change, then sign.",
   "apps": {
@@ -82,7 +82,11 @@
         "ad_label": "Ad",
         "ad_suffix": "· Ad",
         "key_depth": 4,
-        "min_fill": 0.5
+        "min_fill": 0.5,
+        "show_ids": [
+          "context_vertical_actions/context_vertical_action_favorite",
+          "context_chrome_header/chrome_subscribe_button"
+        ]
       }
     },
     "com.facebook.katana": {
